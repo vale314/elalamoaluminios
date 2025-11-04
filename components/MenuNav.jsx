@@ -1,10 +1,11 @@
 "use client";
 import { useEffect, useState } from "react";
 import Link from "next/link";
+import Image from "next/image";
 import { AnimatePresence, motion } from "framer-motion";
 
 export default function MenuNav({
-  logo = "room",
+  logo = "el alamo",
   links = [
     { name: "Machinery", href: "/machinery" },
     { name: "Parts", href: "/parts" },
@@ -28,16 +29,43 @@ export default function MenuNav({
     { name: "Terms of Purchase", href: "#" },
     { name: "Machine Data Share Terms and Conditions", href: "#" },
   ],
-  onContactClick, // opcional: si quieres abrir modal; si no, navega a /contact
+  onContactClick,
 }) {
   const [open, setOpen] = useState(false);
+  const [overHero, setOverHero] = useState(true); // transparente sobre el hero
 
-  // bloquear scroll del body
+  // bloquear scroll del body cuando está abierto el panel
   useEffect(() => {
-    if (open) document.body.style.overflow = "hidden";
-    else document.body.style.overflow = "";
+    document.body.style.overflow = open ? "hidden" : "";
     return () => (document.body.style.overflow = "");
   }, [open]);
+
+  // ✅ Detectar si el header aún está sobre #hero (sin depender de IO)
+  useEffect(() => {
+    const calc = () => {
+      const hero = document.getElementById("hero");
+      const header = document.getElementById("site-header");
+      if (!hero || !header) {
+        setOverHero(false); // si no hay hero, fondo negro
+        return;
+      }
+      const headerH = header.offsetHeight || 80;
+      const rect = hero.getBoundingClientRect();
+      // Si la parte inferior del hero está por debajo de la altura del header,
+      // significa que seguimos "encima" del hero.
+      setOverHero(rect.bottom > headerH);
+    };
+
+    calc();
+    window.addEventListener("scroll", calc, { passive: true });
+    window.addEventListener("resize", calc);
+    window.addEventListener("load", calc);
+    return () => {
+      window.removeEventListener("scroll", calc);
+      window.removeEventListener("resize", calc);
+      window.removeEventListener("load", calc);
+    };
+  }, []);
 
   const close = () => setOpen(false);
   const toggle = () => setOpen((v) => !v);
@@ -57,20 +85,31 @@ export default function MenuNav({
 
   return (
     <>
-      {/* HEADER TRANSPARENTE */}
-      <header className="pointer-events-none fixed left-0 top-0 z-[60] w-full">
-        <div className="pointer-events-auto mx-auto flex max-w-7xl items-center justify-between px-5 py-4 text-white">
+      {/* HEADER FIXED con fondo dinámico */}
+      <header
+        id="site-header"
+        className={`fixed left-0 top-0 z-[60] w-full transition-colors duration-300 ${
+          overHero ? "bg-transparent" : "bg-black/90 backdrop-blur-sm"
+        }`}
+      >
+        <div className="mx-auto flex max-w-7xl items-center justify-between px-5 py-2 text-white">
           <Link href="/" className="text-2xl font-light tracking-tight">
-            {logo}
+            <Image
+              src="/logo-menu4k.png"
+              alt="el alamo"
+              width={200}
+              height={60}
+              className="h-auto w-[100px] md:w-[120px]"
+              priority
+            />
           </Link>
 
-          {/* Botón hamburguesa (=) */}
+          {/* Botón hamburguesa */}
           <button
             aria-label="Open menu"
             onClick={toggle}
             className="group relative h-6 w-6"
           >
-            {/* 3 rayas finas como "=" (arriba/centro/abajo) */}
             <span className="absolute left-0 top-1 block h-[2px] w-full bg-white transition group-hover:opacity-90" />
             <span className="absolute left-0 top-1/2 block h-[2px] w-full -translate-y-1/2 bg-white transition group-hover:opacity-90" />
             <span className="absolute bottom-1 left-0 block h-[2px] w-full bg-white transition group-hover:opacity-90" />
@@ -78,11 +117,10 @@ export default function MenuNav({
         </div>
       </header>
 
-      {/* OVERLAY + PANEL (desktop: panel derecho) */}
+      {/* OVERLAY + PANEL */}
       <AnimatePresence>
         {open && (
           <>
-            {/* Overlay clickable */}
             <motion.button
               aria-label="Close menu"
               onClick={close}
@@ -91,32 +129,19 @@ export default function MenuNav({
               exit={{ opacity: 0 }}
               className="fixed inset-0 z-[70] bg-black"
             />
-
-            {/* Panel */}
             <motion.aside
               initial={{ x: "100%" }}
               animate={{ x: 0 }}
               exit={{ x: "100%" }}
               transition={{ type: "tween", duration: 0.28 }}
-              className="
-                fixed right-0 top-0 z-[75] h-svh w-svw max-w-none
-                bg-black text-white
-                md:h-screen md:w-[42vw] lg:w-[38rem]
-                flex flex-col
-              "
+              className="fixed right-0 top-0 z-[75] h-svh w-svw max-w-none bg-black text-white md:h-screen md:w-[42vw] lg:w-[38rem] flex flex-col"
             >
-              {/* TOP BAR dentro del panel */}
               <div className="flex items-center justify-between px-6 pt-5">
                 <span className="text-sm text-orange-400">Home Page</span>
-
-                {/* Fila de iconos + botón X */}
                 <div className="flex items-center gap-5">
-                  {/* Íconos simples (placeholders) */}
                   <span className="text-xl opacity-80">🌐</span>
                   <span className="text-xl opacity-80">📍</span>
                   <span className="text-xl opacity-80">🔍</span>
-
-                  {/* Botón X circular con borde blanco y X naranja */}
                   <button
                     onClick={close}
                     className="grid h-10 w-10 place-items-center rounded-full border-2 border-white/90"
@@ -135,10 +160,9 @@ export default function MenuNav({
                 </div>
               </div>
 
-              {/* CONTENIDO SCROLLEABLE */}
               <div className="no-scrollbar relative flex-1 overflow-y-auto px-6 pb-40 pt-6">
                 <nav className="space-y-7">
-                  {links.map((l, i) => (
+                  {links.map((l) => (
                     <div key={l.name}>
                       <Link
                         href={l.href}
@@ -151,7 +175,6 @@ export default function MenuNav({
                   ))}
                 </nav>
 
-                {/* Social */}
                 <div className="mt-12">
                   <div className="mb-4 text-sm text-white/70">Social</div>
                   <div className="flex flex-wrap gap-3">
@@ -168,7 +191,6 @@ export default function MenuNav({
                   </div>
                 </div>
 
-                {/* Legales */}
                 <div className="mt-10 text-xs leading-relaxed text-white/80">
                   {legals.map((l, idx) => (
                     <span key={l.name}>
@@ -183,7 +205,6 @@ export default function MenuNav({
                 </div>
               </div>
 
-              {/* CTA pegado abajo (mobile y desktop) */}
               <div className="pointer-events-none absolute inset-x-0 bottom-0 z-[80] bg-black/92 p-4">
                 <div className="mx-auto max-w-[680px] pointer-events-auto">
                   {ContactButton}

@@ -40,4 +40,10 @@ yarn-error.log*
 *.tsbuildinfo
 next-env.d.ts
 
+
+#fotos
+*.png
+*.webp
+
+#videos
 *.mp4
