@@ -3,6 +3,7 @@
 :root {
   --background: #ffffff;
   --foreground: #171717;
+  --text-green: #00a65a; /* 💚 Nueva variable para el texto verde */
 }
 
 @theme inline {
@@ -10,12 +11,15 @@
   --color-foreground: var(--foreground);
   --font-sans: var(--font-geist-sans);
   --font-mono: var(--font-geist-mono);
+  --color-text-green: var(--text-green); /* 💚 También disponible en theme */
 }
 
 @media (prefers-color-scheme: dark) {
   :root {
     --background: #0a0a0a;
     --foreground: #ededed;
+    /* Puedes mantener el mismo verde o cambiarlo si prefieres otro tono en modo oscuro */
+    --text-green: #00a65a;
   }
 }
 

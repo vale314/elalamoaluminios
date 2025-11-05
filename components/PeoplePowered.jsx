@@ -2,9 +2,10 @@
 import Link from "next/link";
 
 export default function PeoplePowered({
-  titleLeft = "PEOPLE",
-  titleRight = "POWERED",
-  copy = `For over 80 years, we have turned our professions into drivers of progress for our employees, partners, and clients. At every step, we take care of your goods and handle all types of flows. What if every movement became an opportunity to positively transform the world around us?`,
+  titleLeft = "EL ALAMO",
+  titleRight = "VISION",
+  copy = `En El Álamo Online puedes explorar nuestro catálogo completo de productos: aluminio, acero, herrajes, láminas, tablaroca, policarbonato, vitrales y más.
+Encuentra calidad, variedad y los mejores precios en un solo lugar.`,
   ctaLabel = "Discover our new identity",
   ctaHref = "#",
   brandHex = "#00A65A", // cambia este valor al verde exacto de tu logo

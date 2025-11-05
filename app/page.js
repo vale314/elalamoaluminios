@@ -3,6 +3,10 @@ import MenuNav from "@/components/MenuNav";
 import Hero from "@/components/Hero";
 import WhySection from "@/components/WhySection";
 import PeoplePowered from "@/components/PeoplePowered";
+import StatsSection from "@/components/StatsSection";
+import StartProject from "@/components/StartProject";
+import MarketSectors from "@/components/MarketSectors";
+import BrandsMarquee from "@/components/BrandsMarquee";
 
 export default function Home() {
   return (
@@ -15,15 +19,23 @@ export default function Home() {
       <MenuNav />
 
       <PeoplePowered
-        titleLeft="PEOPLE"
-        titleRight="POWERED"
+        titleLeft="EL ALAMO"
+        titleRight="ONLINE"
         brandHex="#00A65A" // pon aquí el verde de tu logo
-        ctaLabel="Conoce nuestra nueva identidad"
+        ctaLabel="Conoce nuestro catalogo online"
         ctaHref="/brand"
       />
 
       {/* Resto del contenido */}
       <WhySection />
+
+      <MarketSectors />
+
+      <StartProject />
+
+      <StatsSection />
+
+      <BrandsMarquee />
     </main>
   );
 }
