@@ -7,6 +7,10 @@ import StatsSection from "@/components/StatsSection";
 import StartProject from "@/components/StartProject";
 import MarketSectors from "@/components/MarketSectors";
 import BrandsMarquee from "@/components/BrandsMarquee";
+import Differentiators from "@/components/Differentiators";
+import VisualizerSection from "@/components/VisualizerSection";
+import ContactSection from "@/components/ContactSection";
+import Footer from "@/components/Footer";
 
 export default function Home() {
   return (
@@ -36,6 +40,14 @@ export default function Home() {
       <StatsSection />
 
       <BrandsMarquee />
+
+      <Differentiators />
+
+      <VisualizerSection />
+
+      <ContactSection />
+
+      <Footer />
     </main>
   );
 }

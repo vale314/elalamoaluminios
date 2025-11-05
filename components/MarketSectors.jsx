@@ -125,8 +125,12 @@ function Card({ href, src, title, subtitle }) {
 
       {/* Título */}
       <h3 className="mt-4 text-[20px] font-medium leading-tight text-neutral-800">
-        <a href={href} className="hover:underline">
+        <a href={href} className="underline">
           {title}
+        </a>
+        <br />
+        <a href={href} className="mt-0 text-[70%] font-medium leading-tight">
+          ver mas →
         </a>
       </h3>
 
