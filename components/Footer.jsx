@@ -104,7 +104,7 @@ export default function Footer({
 
           {/* Conditions */}
           <div>
-            <h4 className="text-xl font-semibold">Conditions</h4>
+            <h4 className="text-xl font-semibold">Condiciones</h4>
             <ul className="mt-4 space-y-2">
               {conditions.map((c) => (
                 <li key={c.label}>

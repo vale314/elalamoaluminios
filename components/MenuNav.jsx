@@ -7,13 +7,13 @@ import { AnimatePresence, motion } from "framer-motion";
 export default function MenuNav({
   logo = "el alamo",
   links = [
-    { name: "Machinery", href: "/machinery" },
-    { name: "Parts", href: "/parts" },
-    { name: "Solutions", href: "/solutions" },
-    { name: "Used Equipment", href: "/used-equipment" },
-    { name: "Orange Family", href: "/orange-family" },
-    { name: "Careers", href: "/careers" },
-    { name: "Contact Us", href: "/contact" },
+    { name: "Inicio", href: "/" },
+    { name: "Productos", href: "/productos" },
+    { name: "Tienda Online", href: "/online" },
+    { name: "Vision", href: "/vision" },
+    { name: "Mision", href: "/mision" },
+    { name: "Sucursales", href: "/sucursales" },
+    { name: "Contacto", href: "/contacto" },
   ],
   socials = [
     { name: "Facebook", href: "#", label: "F" },
@@ -23,11 +23,9 @@ export default function MenuNav({
     { name: "Twitter", href: "#", label: "𝕏" },
   ],
   legals = [
-    { name: "Legal", href: "#" },
-    { name: "Privacy Policy", href: "#" },
-    { name: "Terms of Sale", href: "#" },
-    { name: "Terms of Purchase", href: "#" },
-    { name: "Machine Data Share Terms and Conditions", href: "#" },
+    { name: "Politicas de privacidad", href: "#" },
+    { name: "Terminos y condiciones", href: "#" },
+    { name: "Terminos de uso", href: "#" },
   ],
   onContactClick,
 }) {
@@ -79,7 +77,7 @@ export default function MenuNav({
       }}
       className="w-full rounded-md bg-white px-6 py-4 text-center text-sm font-semibold tracking-wide text-black transition hover:bg-white/90"
     >
-      CONTACT US
+      Contactanos
     </button>
   );
 
@@ -137,7 +135,7 @@ export default function MenuNav({
               className="fixed right-0 top-0 z-[75] h-svh w-svw max-w-none bg-black text-white md:h-screen md:w-[42vw] lg:w-[38rem] flex flex-col"
             >
               <div className="flex items-center justify-between px-6 pt-5">
-                <span className="text-sm text-orange-400">Home Page</span>
+                <span className="text-sm text-white">El Alamo</span>
                 <div className="flex items-center gap-5">
                   <span className="text-xl opacity-80">🌐</span>
                   <span className="text-xl opacity-80">📍</span>
@@ -151,7 +149,7 @@ export default function MenuNav({
                     <svg width="18" height="18" viewBox="0 0 24 24" fill="none">
                       <path
                         d="M6 6l12 12M18 6L6 18"
-                        stroke="#ff7a00"
+                        stroke="#ffffffff"
                         strokeWidth="2.5"
                         strokeLinecap="round"
                       />

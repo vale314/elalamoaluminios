@@ -5,17 +5,17 @@ const ITEMS = [
   {
     title: "Calidad",
     icon: "/images/icons/calidad.png", // pon tus PNG en //publicimages/icons/
-    text: "Llevamos para ti productos que son fabricados con los más altos estándares de calidad, por lo que somos los únicos en brindarte el respaldo a través de nuestra Garantía de por vida.",
+    text: "Llevamos para ti productos que son fabricados con los más altos estándares de calidad, por lo que somos los únicos en brindarte el respaldo a través de nuestra garantía.",
   },
   {
     title: "Innovación",
     icon: "/images/icons/inovacion.png",
-    text: "Queremos generar confianza y bienestar en tus espacios, por lo que siempre estamos en la búsqueda de las últimas tendencias en diseño, tecnología y fabricación de los pisos y azulejos cerámicos.",
+    text: "Queremos generar confianza y bienestar en tus espacios, por lo que siempre estamos en la búsqueda de las últimas tendencias en diseño, tecnología y fabricación de los materiales.",
   },
   {
     title: "Servicio",
     icon: "/images/icons/servicio.png",
-    text: "Inspiramos los mejores espacios y damos las herramientas para volverlos realidad a través de nuestras más de 400 tiendas a nivel nacional para materializar tus ideas y hacer realidad tus sueños.",
+    text: "Inspiramos los mejores espacios y damos las herramientas para volverlos realidad a través de nuestras tiendas a nivel nacional para materializar tus ideas y hacer realidad tus sueños.",
   },
 ];
 

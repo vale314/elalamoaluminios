@@ -67,8 +67,8 @@ export default function Hero({
       >
         <div className="mx-auto max-w-7xl">
           <p className="max-w-xl text-white/90 text-sm md:text-base leading-relaxed">
-            3D visualization services for architects, designers, and real estate
-            developers. High quality, realistic timelines, and clear process.
+            Un amplio catálogo de materiales de construcción, con las mejores
+            marcas de aluminio, herrajes, plásticos, acrílicos.
           </p>
 
           <div className="mt-4">
@@ -76,7 +76,7 @@ export default function Hero({
               onClick={onGetInTouch}
               className="rounded-full bg-white px-6 py-3 text-sm font-semibold text-black transition hover:bg-white/90"
             >
-              Get in touch
+              Contactanos
             </button>
           </div>
         </div>

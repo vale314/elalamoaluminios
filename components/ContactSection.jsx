@@ -13,7 +13,7 @@ export default function ContactSection({
           CONTACTANOS
         </h2>
         <p className="mt-4 text-lg md:text-xl">
-          If you have any questions, you can call us or send us a message.
+          Si tiene alguna pregunta, puede llamarnos o enviarnos un mensaje.
         </p>
 
         <div className="mt-10 flex flex-col md:flex-row items-center justify-center gap-6 md:gap-8">
@@ -35,10 +35,10 @@ export default function ContactSection({
               <rect x="2" y="4" width="20" height="16" rx="2" />
               <path d="M22 6 12 13 2 6" />
             </svg>
-            <span className="text-lg font-medium">Send a message</span>
+            <span className="text-lg font-medium">Enviar Mensaje</span>
           </a>
 
-          <span className="text-white/90 text-lg">or</span>
+          <span className="text-white/90 text-lg">o</span>
 
           {/* Call us */}
           <a
@@ -57,7 +57,7 @@ export default function ContactSection({
             >
               <path d="M4 3h3a2 2 0 0 1 2 1.6l.6 2.6a2 2 0 0 1-.5 1.8l-1.4 1.4a16 16 0 0 0 7.4 7.4l1.4-1.4a2 2 0 0 1 1.8-.5l2.6.6A2 2 0 0 1 21 20v3a2 2 0 0 1-2 2h-1C8.268 25 1 17.732 1 8V7a2 2 0 0 1 2-2Z" />
             </svg>
-            <span className="text-lg font-medium">Call us</span>
+            <span className="text-lg font-medium">Llamar Ahora</span>
           </a>
         </div>
       </div>
