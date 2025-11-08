@@ -41,7 +41,7 @@ export default function DetailsSection({
               {items.map((label, i) => (
                 <li
                   key={i}
-                  className="border-b border-white/30 py-4 text-lg md:text-2xl tracking-wide"
+                  className="border-b border-white/30 py-4 capitalize text-lg md:text-2xl tracking-wide"
                 >
                   {label}
                 </li>

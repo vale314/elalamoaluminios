@@ -32,7 +32,7 @@ export default function ProjectHero({
           <h2 className="text-xl md:text-2xl font-light tracking-wider border-b border-white/50 pb-2 mb-3">
             {location}
           </h2>
-          <p className="text-base md:text-lg font-light text-white/90">
+          <p className="text-base capitalize md:text-lg font-light text-white/90">
             {subtitle}
           </p>
         </div>

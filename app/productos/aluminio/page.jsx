@@ -16,7 +16,7 @@ export default function Aluminio() {
           title="ALUMINIO"
           location="Grupo El Alamo"
           subtitle="Industrial, Eurovent, Trad, Euroalum"
-          href="/projects/casa-doha"
+          href="#detalles"
           img="/images/aluminio/aluminio001.jpg"
         />
       </section>
@@ -34,13 +34,14 @@ export default function Aluminio() {
           // { label: "AC FOOTAGE", value: "7,909 SQFT" },
         ]}
       />
-      <DetailsSection
-        img="/images/aluminio/aluminio03.jpg"
-        imgAlt="Casa Doha exterior"
-        description="Soluciones arquitectónicas de la línea tradicional para diferentes usos, aplicaciones y fachada integral."
-        items={["Industrial", "Eurovant", "Tradicional", "Euroalum"]}
-      />
-
+      <section id="detalles">
+        <DetailsSection
+          img="/images/aluminio/aluminio03.jpg"
+          imgAlt="Casa Doha exterior"
+          description="Soluciones arquitectónicas de la línea tradicional para diferentes usos, aplicaciones y fachada integral."
+          items={["Industrial", "Eurovant", "Tradicional", "Euroalum"]}
+        />
+      </section>
       <FeaturesGrid
         images={[
           {
@@ -74,9 +75,6 @@ export default function Aluminio() {
           },
           { label: "Folleto", href: "/docs/aluminio-Euroalum-folleto.pdf" },
         ]}
-        // opcionales:
-        // gap="gap-8"
-        // aspect="aspect-[3/2]"   // cambia relación de aspecto si lo necesitas
       />
 
       <VisualizerSection />
