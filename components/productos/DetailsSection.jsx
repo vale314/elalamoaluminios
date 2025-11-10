@@ -5,7 +5,7 @@ export default function DetailsSection({
   img = "https://arccagroup.us/wp-content/uploads/2025/06/Front-scaled.jpg",
   imgAlt = "Project photo",
   description = "A short description for this project. Replace this text with your own.",
-  items = ["5 BEDROOMS", "9 FULL BATHS", "1 HALF BATH"], // opcional
+  items = [""], // opcional
 }) {
   return (
     <section className="w-full bg-black text-white">

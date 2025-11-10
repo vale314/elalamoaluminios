@@ -27,7 +27,7 @@ const ITEMS = [
     title: "Laminas Poliestireno",
     location: "Decoración interior, construcción y arquitectura...",
     status: "VER MAS",
-    href: "/productos/laminaspoliestireno",
+    href: "/productos/laminas-de-poliestireno",
     img: "/images/productos/3.jpg",
   },
   {
@@ -62,7 +62,7 @@ const ITEMS = [
     title: "Laminas",
     location: "Láminas de todo tipo: tradicionales y modernas...",
     status: "VER MAS",
-    href: "/productos/",
+    href: "/productos/laminas",
     img: "/images/productos/9.jpg",
   },
   {

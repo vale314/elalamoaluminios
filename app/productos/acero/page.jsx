@@ -7,7 +7,7 @@ import ProjectHero from "@/components/productos/ProjectHero";
 import ProjectModuleIntro from "@/components/productos/ProjectModuleIntro";
 import VisualizerSection from "@/components/VisualizerSection";
 
-export default function Aluminio() {
+export default function Page() {
   return (
     <main>
       <MenuNav />

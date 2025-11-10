@@ -21,7 +21,7 @@ const ITEMS = [
     subtitle: "Avellanadoras, barras, arañas, bisagras, escuadras",
   },
   {
-    href: "/productos/material-para-construccion/",
+    href: "/productos/construccion/",
     src: "/images/materialconstruccion-materiales-1-cemento-distribuidora-de-materiales.jpg",
     title: "Materiales Para Construccion",
     subtitle:

@@ -51,7 +51,7 @@ export default function ProjectModuleIntro({
         </div>
 
         {/* Columna Centro: Descripción */}
-        <div className="text-black/80 text-base md:text-lg leading-relaxed md:leading-8 max-w-2xl md:mx-auto">
+        <div className="text-black/80 capitalize text-base md:text-lg leading-relaxed md:leading-8 max-w-2xl md:mx-auto">
           {description}
         </div>
 
