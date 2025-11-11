@@ -21,9 +21,9 @@ const SLIDES = [
     body: "Tablaroca precios en Guadalajara con asesoría y un extenso inventario",
     // métricas (solo desktop)
     kpis: [
-      { value: "6,597", unit: "kg", label: "OPERATING WEIGHT" },
-      { value: "6,308", unit: "mm", label: "REACH" },
-      { value: "2,000", unit: "mm", label: "WIDTH" },
+      // { value: "6,597", unit: "kg", label: "OPERATING WEIGHT" },
+      // { value: "6,308", unit: "mm", label: "REACH" },
+      // { value: "2,000", unit: "mm", label: "WIDTH" },
     ],
     // fondos
     bgDesktop: "/images/slices/1.jpg",
@@ -44,9 +44,9 @@ const SLIDES = [
     sub: "Construcción",
     body: "Todo lo que necesitas para tu proyecto de construcción, decoración o remodelación",
     kpis: [
-      { value: "113", unit: "kw", label: "ENGINE RATED POWER" },
-      { value: "2.0 - 2.5", unit: "m³", label: "BUCKET CAPACITY" },
-      { value: "11,830 - 12,380", unit: "kg", label: "OPERATING WEIGHT" },
+      // { value: "113", unit: "kw", label: "ENGINE RATED POWER" },
+      // { value: "2.0 - 2.5", unit: "m³", label: "BUCKET CAPACITY" },
+      // { value: "11,830 - 12,380", unit: "kg", label: "OPERATING WEIGHT" },
     ],
     bgDesktop: "/images/slices/2.jpg",
     bgMobile: "/images/slices/2.jpg",

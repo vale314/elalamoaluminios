@@ -3,7 +3,7 @@
 import { useRef, useEffect } from "react";
 
 export default function Hero({
-  videoSrc = "/videos/videoExample01.mp4",
+  videoSrc = "https://res.cloudinary.com/dgmlvyi81/video/upload/videoExample01_x2zpyp.mp4",
   poster = "",
   onGetInTouch = () => {
     const el = document.getElementById("contact");

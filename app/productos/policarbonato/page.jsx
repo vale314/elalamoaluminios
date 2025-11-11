@@ -69,7 +69,7 @@ export default function Page() {
         actions={[
           {
             label: "Catálogo",
-            href: "/docs/ALAMO-Policarbonato-macrolux.pdf",
+            href: "https://drive.google.com/file/d/1rURQR1VU5q8YUVKFXvI0ruozxajSSz50/view?usp=drive_link",
           },
         ]}
       />

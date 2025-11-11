@@ -42,10 +42,10 @@ next-env.d.ts
 
 
 #fotos
-*.png
-*.webp
-*.jpg
-*.jpeg
+# *.png
+# *.webp
+# *.jpg
+# *.jpeg
 
 #videos
 *.mp4

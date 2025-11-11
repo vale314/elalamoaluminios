@@ -68,7 +68,7 @@ export default function Page() {
         actions={[
           {
             label: "Catálogo",
-            href: "/docs/vitrales.pdf",
+            href: "https://drive.google.com/file/d/1Xm948P5C2kpRC9nPHO860AGCpFngnJPi/view?usp=drive_link",
           },
         ]}
       />

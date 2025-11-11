@@ -62,19 +62,28 @@ export default function Page() {
         actions={[
           {
             label: "Línea Industrial",
-            href: "/docs/aluminio-Industrial-ALAMO.pdf",
+            href: "https://drive.google.com/file/d/1ynC-BxANJ1cjQEZfGUTjwq7JCFJS0NJr/view?usp=drive_link",
           },
-          { label: "Eurovent", href: "/docs/aluminio-Eurovent.pdf" },
-          { label: "Euroalum", href: "/docs/aluminio-Alamo-Euroalum.pdf" },
+          {
+            label: "Eurovent",
+            href: "https://drive.google.com/file/d/1jjZbJ-lOZZc93Q0yG6I2_3C2-rwqjhG1/view?usp=drive_link",
+          },
+          {
+            label: "Euroalum",
+            href: "https://drive.google.com/file/d/1TiLDZdGVD398gN-sNaBAxCyf5TcIWj6W/view?usp=drive_link",
+          },
           {
             label: "Euroalum - Herrajes",
-            href: "/docs/aluminio-Euroalum-herrajes.pdf",
+            href: "https://drive.google.com/file/d/1urvBP4eM4m5T5UiHOYBl_CR-0fi78BWq/view?usp=drive_link",
           },
           {
             label: "Tradicional",
-            href: "/docs/aluminio-Tradicional-INDALUM.pdf",
+            href: "https://drive.google.com/file/d/1OvXFaH0qPTCLZlkeocRa9a9aFhfKePy2/view?usp=drive_link",
           },
-          { label: "Folleto", href: "/docs/aluminio-Euroalum-folleto.pdf" },
+          {
+            label: "Folleto",
+            href: "https://drive.google.com/file/d/1mqCP7TtxbuYNCNtk-Tj-C-jPykCq8ttm/view?usp=drive_link",
+          },
         ]}
       />
 

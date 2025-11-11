@@ -63,32 +63,39 @@ export default function Page() {
         actions={[
           {
             label: "AGM",
-            href: "/docs/Herrajes-AGM.pdf",
+            href: "https://drive.google.com/file/d/1Y-3g_AfE6SuceHmgnqdOj7FzC1qnvrKV/view?usp=drive_link",
           },
-          { label: "Bruken", href: "/docs/Herrajes-BRUKEN.pdf" },
+          {
+            label: "Bruken",
+            href: "https://drive.google.com/file/d/1pPlAD1MZOCUZPd88f_eWS1DifqX83c25/view?usp=drive_link",
+          },
           {
             label: "Española",
-            href: "/docs/Herrajes-Espanola.pdf",
+            href: "https://drive.google.com/file/d/1gz14ql4GKRipj6RjimVf9ZSIR7nqzboq/view?usp=drive_link",
           },
           {
             label: "Eurovent",
-            href: "/docs/Herrajes-Eurovent.pdf",
+            href: "https://drive.google.com/file/d/1FihBP0c-XU-XVgeybsnCtNYR_kcr6dJI/view?usp=drive_link",
           },
           {
             label: "Galier",
-            href: "/docs/Herrajes-Galier.pdf",
+            href: "https://drive.google.com/file/d/1U6DmMo20uS0qZaSh0wgp2hbYA9GPRpUo/view?usp=drive_link",
           },
           {
             label: "Herralum",
-            href: "/docs/Herrajes-HERRALUM.pdf",
+            href: "https://drive.google.com/file/d/1ok93eEKwRoPIZEvHQ95jM3LTXDEF55qI/view?usp=drive_link",
           },
           {
             label: "Jackson",
-            href: "/docs/Herrajes-Jackson.pdf",
+            href: "https://drive.google.com/file/d/1ZTZoovdv6skKs1K8F9a0DnghnflURtUO/view?usp=drive_link",
           },
           {
             label: "Pennsylvania",
-            href: "/docs/Herrajes-PENNSYLVANIA.pdf",
+            href: "https://drive.google.com/file/d/1gOM7I_UMwWuL8RHmIPHXW9Lg1OyuuKpS/view?usp=drive_link",
+          },
+          {
+            label: "EuroAlum",
+            href: "https://drive.google.com/file/d/17ahzv4reeeaVxvnj5BIld2CpWJct6GEl/view?usp=drive_link",
           },
         ]}
       />

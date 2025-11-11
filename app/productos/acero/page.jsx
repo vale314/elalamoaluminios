@@ -70,20 +70,23 @@ export default function Page() {
         actions={[
           {
             label: "Comerciales",
-            href: "/docs/acero-comerciales.pdf",
+            href: "https://drive.google.com/file/d/1LmTghjBjWasRonx4M3FTHhxsdpM_LgsR/view?usp=drive_link",
           },
-          { label: "Corrugados", href: "/docs/acero-corrugados.pdf" },
+          {
+            label: "Corrugados",
+            href: "https://drive.google.com/file/d/1F_fZJeKexrNP4_HxCjZgrj_0sa2Ox3Z8/view?usp=drive_link",
+          },
           {
             label: "Soleras y placas",
-            href: "/docs/acero-estructurales-vigas.pdf",
+            href: "https://drive.google.com/file/d/1ZtwPSgamRgTo8EgUrdIevcqNPFHUBUNr/view?usp=drive_link",
           },
           {
             label: "Tubulares y láminas",
-            href: "/docs/acero-perfiles-tubulares-y-laminas.pdf",
+            href: "https://drive.google.com/file/d/13_fbFW83aUWKNjQEqffIWzrxuscZFo9H/view?usp=drive_link",
           },
           {
             label: "Vigas y estructurales",
-            href: "/docs/acero-planos-soleras-y-placas.pdf",
+            href: "https://drive.google.com/file/d/1FK5XjvmRw8_-jPhZsuK42wLOEfzkbciz/view?usp=drive_link",
           },
         ]}
       />

@@ -68,13 +68,34 @@ export default function Page() {
         ]}
         heading="Descargas"
         actions={[
-          { label: "Ajedrez", href: "/docs/poliestireno01.pdf" },
-          { label: "Córdoba", href: "/docs/poliestireno02.pdf" },
-          { label: "Delfín", href: "/docs/poliestireno03.pdf" },
-          { label: "Gaviota", href: "/docs/poliestireno04.pdf" },
-          { label: "Hojas Laurel", href: "/docs/poliestireno05.pdf" },
-          { label: "Lisos", href: "/docs/poliestireno06.pdf" },
-          { label: "Otoño", href: "/docs/poliestireno07.pdf" },
+          {
+            label: "Ajedrez",
+            href: "https://drive.google.com/file/d/1YoAQNYgUTUzLF33DHG9mgZhD46ZqtdIZ/view?usp=drive_link",
+          },
+          {
+            label: "Córdoba",
+            href: "https://drive.google.com/file/d/11blOTILnHjSWOvuILMEDO-NnKCaGKeOW/view?usp=drive_link",
+          },
+          {
+            label: "Delfín",
+            href: "https://drive.google.com/file/d/17Sk6mOzp-bP01a62J9pnAnisjzqJjRAk/view?usp=drive_link",
+          },
+          {
+            label: "Gaviota",
+            href: "https://drive.google.com/file/d/1T5K1qxU2AOG7VTVYNYkMzlNgpN-7R5Yc/view?usp=drive_link",
+          },
+          {
+            label: "Hojas Laurel",
+            href: "https://drive.google.com/file/d/1k5dkpBnk7fEyy4VmEJTuVOUR7nAfoPmU/view?usp=drive_link",
+          },
+          {
+            label: "Lisos",
+            href: "https://drive.google.com/file/d/1yt9pQTjwWQuEBS8DFmejWMJGSzE-YGwq/view?usp=drive_link",
+          },
+          {
+            label: "Otoño",
+            href: "https://drive.google.com/file/d/1sL3mWRZM-AqXGvuaT7I33V7H4TBea9Vc/view?usp=drive_link",
+          },
         ]}
       />
 
