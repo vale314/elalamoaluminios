@@ -9,7 +9,7 @@ const ITEMS = [
   },
   {
     title: "Innovación",
-    icon: "/images/icons/innovacion.png",
+    icon: "/images/icons/inovacion.png",
     text: "Queremos generar confianza y bienestar en tus espacios, por lo que siempre estamos en la búsqueda de las últimas tendencias en diseño, tecnología y fabricación de materiales.",
   },
   {

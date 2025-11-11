@@ -78,7 +78,7 @@ export default function MenuNav({
         else window.location.href = "/contacto";
         close();
       }}
-      className="w-full rounded-md bg-white px-6 py-4 text-center text-sm font-semibold tracking-wide text-black transition hover:bg-white/90"
+      className="w-full rounded-md bg-white px-6 py-4 text-center text-sm font-semibold tracking-wide text-black transition hover:bg-white/90 cursor-pointer"
     >
       Contáctanos
     </button>
@@ -109,7 +109,7 @@ export default function MenuNav({
           <button
             aria-label="Open menu"
             onClick={toggle}
-            className="group relative h-6 w-6"
+            className="group relative h-6 w-6 cursor-pointer"
           >
             <span className="absolute left-0 top-1 block h-[2px] w-full bg-white transition group-hover:opacity-90" />
             <span className="absolute left-0 top-1/2 block h-[2px] w-full -translate-y-1/2 bg-white transition group-hover:opacity-90" />
@@ -128,7 +128,7 @@ export default function MenuNav({
               initial={{ opacity: 0 }}
               animate={{ opacity: 0.5 }}
               exit={{ opacity: 0 }}
-              className="fixed inset-0 z-[70] bg-black"
+              className="fixed inset-0 z-[70] bg-black cursor-pointer"
             />
             <motion.aside
               initial={{ x: "100%" }}
@@ -148,7 +148,7 @@ export default function MenuNav({
                   </span>
                   <button
                     onClick={close}
-                    className="grid h-10 w-10 place-items-center rounded-full border-2 border-white/90"
+                    className="grid h-10 w-10 place-items-center rounded-full border-2 border-white/90 cursor-pointer"
                     aria-label="Close"
                     title="Close"
                   >

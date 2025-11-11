@@ -64,7 +64,7 @@ const ITEMS = [
   },
   {
     href: "/productos/laminas-de-poliestireno",
-    src: "/images/Acrílico-sólido-verde.jpg",
+    src: "/images/Acrilico-solido-verde.jpg",
     title: "Láminas de poliestireno",
     subtitle: "Son ideales para espacios como canceles de baño y lámparas",
   },
