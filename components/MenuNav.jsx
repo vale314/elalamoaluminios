@@ -10,22 +10,25 @@ export default function MenuNav({
     { name: "Inicio", href: "/" },
     { name: "Productos", href: "/productos" },
     { name: "Tienda Online", href: "/online" },
-    { name: "Vision", href: "/vision" },
-    { name: "Mision", href: "/mision" },
+    { name: "Visión", href: "/vision" },
+    { name: "Misión", href: "/mision" },
     { name: "Sucursales", href: "/sucursales" },
     { name: "Contacto", href: "/contacto" },
   ],
   socials = [
-    { name: "Facebook", href: "#", label: "F" },
+    {
+      name: "Facebook",
+      href: "https://www.facebook.com/materialesconstrualamo",
+      label: "F",
+    },
     { name: "Instagram", href: "#", label: "IG" },
     { name: "LinkedIn", href: "#", label: "in" },
     { name: "YouTube", href: "#", label: "▶" },
-    { name: "Twitter", href: "#", label: "𝕏" },
   ],
   legals = [
-    { name: "Politicas de privacidad", href: "#" },
-    { name: "Terminos y condiciones", href: "#" },
-    { name: "Terminos de uso", href: "#" },
+    { name: "Políticas de privacidad", href: "/politicas-de-privacidad" },
+    { name: "Términos y condiciones", href: "/terminos-y-condicione" },
+    { name: "Términos de uso", href: "/terminos-de-uso" },
   ],
   onContactClick,
 }) {
@@ -72,12 +75,12 @@ export default function MenuNav({
     <button
       onClick={() => {
         if (onContactClick) onContactClick();
-        else window.location.href = "/contact";
+        else window.location.href = "/contacto";
         close();
       }}
       className="w-full rounded-md bg-white px-6 py-4 text-center text-sm font-semibold tracking-wide text-black transition hover:bg-white/90"
     >
-      Contactanos
+      Contáctanos
     </button>
   );
 
@@ -135,11 +138,14 @@ export default function MenuNav({
               className="fixed right-0 top-0 z-[75] h-svh w-svw max-w-none bg-black text-white md:h-screen md:w-[42vw] lg:w-[38rem] flex flex-col"
             >
               <div className="flex items-center justify-between px-6 pt-5">
-                <span className="text-sm text-white">El Alamo</span>
+                <span className="text-sm text-white">El Álamo</span>
                 <div className="flex items-center gap-5">
-                  <span className="text-xl opacity-80">🌐</span>
-                  <span className="text-xl opacity-80">📍</span>
-                  <span className="text-xl opacity-80">🔍</span>
+                  <span className="text-xl opacity-80">
+                    <a className="mr-5" href="/contacto">
+                      ☎️
+                    </a>
+                    <a href="/sucursales">📍</a>
+                  </span>
                   <button
                     onClick={close}
                     className="grid h-10 w-10 place-items-center rounded-full border-2 border-white/90"

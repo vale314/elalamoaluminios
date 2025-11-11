@@ -1,9 +1,9 @@
 // components/MissionSection.jsx
 export default function MissionSection({
   eyebrow = "NUESTRA VISIÓN",
-  title = "Servicio, Integridad, y Calidad",
+  title = "Servicio, Integridad y Calidad",
   kicker = "Exigencias dinámicas",
-  description = `Grupo El Álamo, busca apoyar a la cadena empresarial al buscar productos y servicios de calidad. Lograr responder a los retos que el mercado de la construcción exige para así consolidar su presencia a nivel nacional.`,
+  description = `Grupo El Álamo busca apoyar a la cadena empresarial al buscar productos y servicios de calidad. Lograr responder a los retos que el mercado de la construcción exige para así consolidar su presencia a nivel nacional.`,
   pillars = [
     {
       icon: (
@@ -44,8 +44,6 @@ export default function MissionSection({
         <div className="mb-3 text-xs font-semibold tracking-widest text-neutral-600">
           {eyebrow}
         </div>
-        {/* Card blanca interior */}
-        {/* Eyebrow */}
 
         {/* Kicker opcional */}
         {kicker && (

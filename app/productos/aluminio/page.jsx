@@ -13,9 +13,9 @@ export default function Page() {
       <MenuNav />
       <section id="hero">
         <ProjectHero
-          title="ALUMINIO"
-          location="Grupo El Alamo"
-          subtitle="Industrial, Eurovent, Trad, Euroalum"
+          title="Aluminio"
+          location="Grupo El Álamo"
+          subtitle="Industrial, Eurovent, Tradicional, Euroalum"
           href="#detalles"
           img="/images/aluminio/aluminio001.jpg"
         />
@@ -23,25 +23,26 @@ export default function Page() {
 
       <ProjectModuleIntro
         iconSrc="/images/logo3.png"
-        iconAlt="ARCCA"
-        title="Alumnio"
-        description="El Álamo, conocemos las exigencias arquitectónicas y urbanísticas actuales: energía, seguridad y automatización, por lo que brindamos soluciones integrales de aluminio. Contamos con aluminio en todas las líneas y colores."
+        iconAlt="El Álamo"
+        title="Aluminio"
+        description="En El Álamo conocemos las exigencias arquitectónicas y urbanísticas actuales: energía, seguridad y automatización, por lo que brindamos soluciones integrales de aluminio. Contamos con aluminio en todas las líneas y colores."
         stats={[
           {
-            label: "Lineas:",
-            value: "Industrial, Eurovant, Tradicional, Euroalum",
+            label: "Líneas:",
+            value: "Industrial, Eurovent, Tradicional, Euroalum",
           },
-          // { label: "AC FOOTAGE", value: "7,909 SQFT" },
         ]}
       />
+
       <section id="detalles">
         <DetailsSection
           img="/images/aluminio/aluminio03.jpg"
-          imgAlt="Casa Doha exterior"
-          description="Soluciones arquitectónicas de la línea tradicional para diferentes usos, aplicaciones y fachada integral."
-          items={["Industrial", "Eurovant", "Tradicional", "Euroalum"]}
+          imgAlt="Línea de aluminio El Álamo"
+          description="Soluciones arquitectónicas de la línea tradicional para diferentes usos, aplicaciones y fachadas integrales."
+          items={["Industrial", "Eurovent", "Tradicional", "Euroalum"]}
         />
       </section>
+
       <FeaturesGrid
         images={[
           {
@@ -57,16 +58,16 @@ export default function Page() {
             alt: "Foto C",
           },
         ]}
-        heading="DESCARGAS"
+        heading="Descargas"
         actions={[
           {
-            label: "Linea Industrial",
+            label: "Línea Industrial",
             href: "/docs/aluminio-Industrial-ALAMO.pdf",
           },
           { label: "Eurovent", href: "/docs/aluminio-Eurovent.pdf" },
           { label: "Euroalum", href: "/docs/aluminio-Alamo-Euroalum.pdf" },
           {
-            label: "Euroalum-herrajes",
+            label: "Euroalum - Herrajes",
             href: "/docs/aluminio-Euroalum-herrajes.pdf",
           },
           {
@@ -78,9 +79,7 @@ export default function Page() {
       />
 
       <VisualizerSection />
-
       <ContactSection />
-
       <Footer />
     </main>
   );

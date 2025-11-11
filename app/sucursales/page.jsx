@@ -14,7 +14,7 @@ export default function ProductosPage() {
           title="Sucursales"
           location="Grupo El Alamo"
           subtitle=""
-          href="#detalles"
+          href=""
           img="/images/sucursales/001.jpg"
         />
       </section>

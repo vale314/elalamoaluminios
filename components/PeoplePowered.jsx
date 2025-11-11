@@ -2,11 +2,11 @@
 import Link from "next/link";
 
 export default function PeoplePowered({
-  titleLeft = "EL ALAMO",
-  titleRight = "VISION",
+  titleLeft = "EL ÁLAMO",
+  titleRight = "VISIÓN",
   copy = `En El Álamo Online puedes explorar nuestro catálogo completo de productos: aluminio, acero, herrajes, láminas, tablaroca, policarbonato, vitrales y más.
 Encuentra calidad, variedad y los mejores precios en un solo lugar.`,
-  ctaLabel = "Discover our new identity",
+  ctaLabel = "Grupo El Álamo",
   ctaHref = "#",
   brandHex = "#00A65A", // cambia este valor al verde exacto de tu logo
 }) {

@@ -14,12 +14,12 @@ const BRANCHES = [
   },
   {
     id: "mpk",
-    name: "El Alamo, 45560",
+    name: "El Álamo, 45560",
     imageUrl: "/images/sucursales/01.jpg", // foto del negocio (opcional)
     mapImage: "/images/sucursales/01.jpg",
     addressLines: [
       "Calz. Jesús González Gallo 3133",
-      "El Alamo, 45560 Guadalajara, Jal.",
+      "El Álamo, 45560 Guadalajara, Jal.",
     ],
     mapsLink: "https://maps.app.goo.gl/1LYgxdmGrq61czKm6",
     phone: "33 3635 8050",
@@ -30,7 +30,7 @@ const BRANCHES = [
     imageUrl: "/images/sucursales/05.jpg", // foto del negocio (opcional)
     mapImage: "/images/sucursales/05.jpg",
     addressLines: [
-      "Av Heroe Inmortal 42, Morelos I,",
+      "Av. Héroe Inmortal 42, Morelos I,",
       "20298 Aguascalientes, Ags.",
     ],
     mapsLink: "https://maps.app.goo.gl/jPA7PSpYfPyT824h7",
@@ -54,7 +54,7 @@ const BRANCHES = [
     imageUrl: "/images/sucursales/02.jpg", // foto del negocio (opcional)
     mapImage: "/images/sucursales/02.jpg",
     addressLines: [
-      "Carretera, Carr. Guadalajara - Chapala KM 28",
+      "Carretera, Carr. Guadalajara - Chapala km 28",
       "45850 Ixtlahuacán de los Membrillos, Jal.",
     ],
     mapsLink: "https://maps.app.goo.gl/yMqvnwzoRzd9nAQ48",
@@ -151,8 +151,8 @@ export default function BranchesSection({
                       target="_blank"
                       rel="noopener noreferrer"
                       className="inline-flex h-10 w-10 items-center justify-center rounded-full bg-black/5 hover:bg-black/10"
-                      aria-label="Directions"
-                      title="Directions"
+                      aria-label="Cómo llegar"
+                      title="Cómo llegar"
                     >
                       {/* ícono pin simple */}
                       <svg
@@ -169,14 +169,14 @@ export default function BranchesSection({
 
                 {/* Phone */}
                 <div className="mt-4 border-t border-black/10 pt-4">
-                  <p className="text-lg font-semibold text-black">Telefono</p>
+                  <p className="text-lg font-semibold text-black">Teléfono</p>
                   <div className="mt-1 flex items-center justify-between">
                     <span className="text-sm text-black/70">{b.phone}</span>
                     <a
                       href={`tel:${b.phone.replace(/[^+\d]/g, "")}`}
                       className="inline-flex h-10 w-10 items-center justify-center rounded-full bg-black/5 hover:bg-black/10"
-                      aria-label="Call"
-                      title="Call"
+                      aria-label="Llamar"
+                      title="Llamar"
                     >
                       {/* ícono teléfono */}
                       <svg

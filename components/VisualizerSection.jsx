@@ -9,10 +9,7 @@ export default function VisualizerSection() {
         <div className="grid grid-cols-1 items-center gap-10 md:grid-cols-2">
           {/* ==== Imagen lado izquierdo ==== */}
           <div className="relative">
-            <a
-              href="javascript:roomvo.startStandaloneVisualizer('floor', 7107);"
-              className="block"
-            >
+            <a href="tel:3336380401" className="block">
               <figure>
                 <Image
                   src="/images/banners/2.jpg"
@@ -29,14 +26,14 @@ export default function VisualizerSection() {
           {/* ==== Texto + botón lado derecho ==== */}
           <div className="text-center md:text-left flex flex-col items-center md:items-start justify-center space-y-6">
             <p className="text-lg md:text-3xl font-light text-gray-600 leading-snug">
-              Llamanos y cotiza todo lo necesario al precio mas bajo del mercado
+              Llámanos y cotiza todo lo necesario al precio más bajo del mercado
             </p>
 
             <a
-              href="javascript:roomvo.startStandaloneVisualizer('floor', 7380);"
+              href="tel:3336380401"
               className="inline-block rounded-sm bg-black px-10 py-3 text-white text-base font-bold hover:bg-gray-700 transition"
             >
-              Llamar Ahora
+              Llamar ahora
             </a>
           </div>
         </div>

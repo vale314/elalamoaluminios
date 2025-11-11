@@ -14,8 +14,8 @@ export default function Page() {
       <section id="hero">
         <ProjectHero
           title="Tablaroca"
-          location="Grupo El Alamo"
-          subtitle="Calidad, resistencia, facilidad de acabado"
+          location="Grupo El Álamo"
+          subtitle="Calidad, resistencia y facilidad de acabado"
           href="#detalles"
           img="/images/tablaroca/001.jpg"
         />
@@ -23,7 +23,7 @@ export default function Page() {
 
       <ProjectModuleIntro
         iconSrc="/images/logo3.png"
-        iconAlt="El Alamo"
+        iconAlt="El Álamo"
         title="Tablaroca"
         description="El Álamo te da acceso a todas las bondades de la tablaroca: calidad, resistencia, facilidad de acabado y rapidez de instalación. Siempre al mejor precio."
         stats={[
@@ -31,23 +31,24 @@ export default function Page() {
             label: "Marcas:",
             value: "",
           },
-          // { label: "AC FOOTAGE", value: "7,909 SQFT" },
         ]}
       />
+
       <section id="detalles">
         <DetailsSection
           img="/images/tablaroca/02.jpg"
           imgAlt=""
-          description=" Los tableros de yeso marca Tablaroca® Ultralight® están elaborados con una nueva formulación que permite que sean hasta 30% más ligeros y hasta 40% más resistentes."
+          description="Los tableros de yeso marca Tablaroca® Ultralight® están elaborados con una nueva formulación que permite que sean hasta un 30% más ligeros y hasta un 40% más resistentes."
           items={[
-            "Más fáciles de cortar y atornillar.",
-            "Baja generación de polvo.",
+            "Más fáciles de cortar y atornillar",
+            "Baja generación de polvo",
             "Menos pandeo",
-            "Fabricados con las normas ASTM",
+            "Fabricados bajo las normas ASTM",
             "Clasificados Clase A",
           ]}
         />
       </section>
+
       <FeaturesGrid
         images={[
           {
@@ -67,9 +68,7 @@ export default function Page() {
       />
 
       <VisualizerSection />
-
       <ContactSection />
-
       <Footer />
     </main>
   );

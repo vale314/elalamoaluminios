@@ -14,8 +14,8 @@ export default function Page() {
       <section id="hero">
         <ProjectHero
           title="Vitrales"
-          location="Grupo El Alamo"
-          subtitle="Disponibles en gran variedad de estructuras, espesores, colores"
+          location="Grupo El Álamo"
+          subtitle="Disponibles en gran variedad de estructuras, espesores y colores"
           href="#detalles"
           img="/images/vitrales/001.jpg"
         />
@@ -23,17 +23,17 @@ export default function Page() {
 
       <ProjectModuleIntro
         iconSrc="/images/logo3.png"
-        iconAlt="El Alamo"
-        title="Laminas"
-        description="Contamos con diseños exclusivos y marcas reconocidas que garantizan elegancia, precisión y acabado profesional en cada pieza."
+        iconAlt="El Álamo"
+        title="Vitrales"
+        description="Contamos con diseños exclusivos y marcas reconocidas que garantizan elegancia, precisión y un acabado profesional en cada pieza."
         stats={[
           {
             label: "Marcas:",
             value: "",
           },
-          // { label: "AC FOOTAGE", value: "7,909 SQFT" },
         ]}
       />
+
       <section id="detalles">
         <DetailsSection
           img="/images/vitrales/02.jpg"
@@ -48,6 +48,7 @@ export default function Page() {
           ]}
         />
       </section>
+
       <FeaturesGrid
         images={[
           {
@@ -66,16 +67,14 @@ export default function Page() {
         heading="DESCARGAS"
         actions={[
           {
-            label: "Catalogo",
+            label: "Catálogo",
             href: "/docs/vitrales.pdf",
           },
         ]}
       />
 
       <VisualizerSection />
-
       <ContactSection />
-
       <Footer />
     </main>
   );

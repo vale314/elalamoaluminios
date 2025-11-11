@@ -18,7 +18,7 @@ const SLIDES = [
       </>
     ),
     sub: "Tablaroca",
-    body: "Tablaroca Precios en Guadalajara con asesoría y un extenso inventario",
+    body: "Tablaroca precios en Guadalajara con asesoría y un extenso inventario",
     // métricas (solo desktop)
     kpis: [
       { value: "6,597", unit: "kg", label: "OPERATING WEIGHT" },
@@ -41,7 +41,7 @@ const SLIDES = [
         Todo lo <strong>necesario</strong> para <strong>tu proyecto</strong>
       </>
     ),
-    sub: "Construccion",
+    sub: "Construcción",
     body: "Todo lo que necesitas para tu proyecto de construcción, decoración o remodelación",
     kpis: [
       { value: "113", unit: "kw", label: "ENGINE RATED POWER" },
@@ -55,18 +55,18 @@ const SLIDES = [
     id: 3,
     h1Desktop: (
       <>
-        <strong>Extenso</strong> catologo y <strong>capacidad</strong>{" "}
+        <strong>Extenso</strong> catálogo y <strong>capacidad</strong>{" "}
         <strong>de suministro</strong>
       </>
     ),
     h1Mobile: (
       <>
-        <strong>Extenso</strong> catologo y <strong>capacidad</strong>{" "}
+        <strong>Extenso</strong> catálogo y <strong>capacidad</strong>{" "}
         <strong>de suministro</strong>
       </>
     ),
-    sub: "Provedores",
-    body: "Aluminio, Acero, Herrajes, Construccion, Tablarroca, Policarbonato, Tinacos y Cisternas...",
+    sub: "Proveedores",
+    body: "Aluminio, Acero, Herrajes, Construcción, Tablaroca, Policarbonato, Tinacos y Cisternas...",
     kpis: null, // sin KPIs para este
     bgDesktop: "/images/slices/4.jpg",
     bgMobile: "/images/slices/4.jpg",

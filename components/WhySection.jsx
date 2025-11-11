@@ -9,19 +9,19 @@ export default function WhySection() {
         <div>
           {/* Subtítulo */}
           <p className="uppercase tracking-widest text-sm mb-3">
-            Por qué Álamo?
+            ¿Por qué Álamo?
           </p>
 
           {/* Título principal estilo PEOPLE POWERED */}
           <h2 className="leading-[0.9] mb-6">
             <span className="uppercase block text-[clamp(32px,7vw,80px)] font-extrabold tracking-tight">
-              Tenemos Los
+              Tenemos los
             </span>
             <span
               className="uppercase block text-[clamp(32px,7vw,80px)] font-extrabold tracking-tight"
               style={{ color: "var(--text-green)" }}
             >
-              Mejores productos
+              mejores productos
             </span>
           </h2>
 
@@ -31,17 +31,17 @@ export default function WhySection() {
           {/* Descripción */}
           <p className="mt-6 max-w-3xl text-[clamp(16px,2.4vw,20px)] leading-relaxed text-white/80">
             Somos una empresa 100% mexicana con más de 50 años en el medio.
-            Nuestro amplio catálogo de materiales de construcción, contiene las
+            Nuestro amplio catálogo de materiales de construcción contiene las
             mejores marcas de aluminio, herrajes, plásticos, acrílicos y más.
           </p>
 
           {/* Botón CTA */}
           <div className="mt-10">
             <a
-              href="#projects"
+              href="/productos"
               className="inline-flex items-center gap-3 rounded-xl bg-white px-6 py-3 text-[15px] font-medium text-black shadow-sm ring-1 ring-white/20 transition hover:translate-y-[-2px] hover:bg-zinc-200"
             >
-              Ver Productos
+              Ver productos
               <svg
                 aria-hidden="true"
                 viewBox="0 0 24 24"
@@ -61,7 +61,7 @@ export default function WhySection() {
         <div className="overflow-hidden rounded-lg">
           <Image
             src="/images/whyus01.webp"
-            alt="Modern architectural design"
+            alt="Diseño arquitectónico moderno"
             width={800}
             height={600}
             className="rounded-lg object-cover w-full h-auto transition-transform duration-700 hover:scale-105"

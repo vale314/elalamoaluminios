@@ -10,7 +10,7 @@ export default function StatsSection() {
     {
       icon: StarIcon(),
       value: "4.9",
-      suffix: "-Estrellas",
+      suffix: " Reseñas",
       title: "Calidad Premium",
     },
     // { icon: ChartIcon(), value: "$2.5B", suffix: "", title: "Combined Value" },
@@ -18,14 +18,14 @@ export default function StatsSection() {
       icon: MedalIcon(),
       value: "50",
       suffix: "+",
-      title: "Años De Experiencia",
+      title: "Años de experiencia",
     },
     // { icon: VestIcon(), value: "130", suffix: "+", title: "Infinity Staff" },
     {
       icon: LocationIcon(),
       value: "10",
       suffix: "",
-      title: "Sucursales En Mexico",
+      title: "Sucursales en México",
     },
   ];
 

@@ -1,4 +1,12 @@
+// components/StartProject.jsx
+"use client";
+
 export default function StartProject() {
+  const scrollToContact = () => {
+    const el = document.getElementById("contact");
+    if (el) el.scrollIntoView({ behavior: "smooth" });
+  };
+
   return (
     <section className="bg-black py-20 md:py-28">
       <div className="mx-auto max-w-6xl px-6 text-center flex flex-col items-center">
@@ -28,7 +36,7 @@ export default function StartProject() {
             color: "white",
           }}
         >
-          Coticemos tu{" "}
+          Cotizamos tu{" "}
           <strong
             style={{
               WebkitTextStroke: "0px",
@@ -39,14 +47,15 @@ export default function StartProject() {
           </strong>
         </h2>
 
-        {/* Botón */}
+        {/* Botón con scroll suave */}
         <div className="mt-10">
-          <a
-            href="#contacto"
+          <button
+            onClick={scrollToContact}
+            type="button"
             className="inline-block border-2 border-white bg-transparent px-8 py-3 text-lg font-bold uppercase tracking-wide text-white transition hover:bg-white hover:text-black"
           >
-            Contactanos
-          </a>
+            Contáctanos
+          </button>
         </div>
       </div>
     </section>

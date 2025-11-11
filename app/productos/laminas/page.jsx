@@ -13,8 +13,8 @@ export default function Page() {
       <MenuNav />
       <section id="hero">
         <ProjectHero
-          title="Laminas"
-          location="Grupo El Alamo"
+          title="Láminas"
+          location="Grupo El Álamo"
           subtitle="Contamos con las mejores marcas en láminas"
           href="#detalles"
           img="/images/laminas/001.jpg"
@@ -23,24 +23,24 @@ export default function Page() {
 
       <ProjectModuleIntro
         iconSrc="/images/logo3.png"
-        iconAlt="El Alamo"
-        title="Laminas"
+        iconAlt="El Álamo"
+        title="Láminas"
         description="Su material las hace fáciles de instalar y muy útiles para uso comercial o residencial."
         stats={[
           {
             label: "Marcas:",
             value: "",
           },
-          // { label: "AC FOOTAGE", value: "7,909 SQFT" },
         ]}
       />
+
       <section id="detalles">
         <DetailsSection
           img="/images/laminas/02.jpg"
           imgAlt=""
           description="Fabricadas en materiales como acero galvanizado, fibrocemento o PVC, ofrecen gran durabilidad, resistencia a la intemperie y bajo mantenimiento."
           items={[
-            "Alta resistencia a impactos, corrosión",
+            "Alta resistencia a impactos y corrosión",
             "Protección UV",
             "Excelente drenaje pluvial",
             "Fácil instalación",
@@ -48,6 +48,7 @@ export default function Page() {
           ]}
         />
       </section>
+
       <FeaturesGrid
         images={[
           {
@@ -67,9 +68,7 @@ export default function Page() {
       />
 
       <VisualizerSection />
-
       <ContactSection />
-
       <Footer />
     </main>
   );

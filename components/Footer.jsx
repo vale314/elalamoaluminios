@@ -3,43 +3,45 @@ import Link from "next/link";
 
 const quickLinksLeft = [
   { label: "Inicio", href: "/", active: true },
-  { label: "Productos", href: "/expertise" },
-  { label: "Vision", href: "/brochures" },
-  { label: "Mision", href: "/people" },
-  { label: "Sucursales", href: "/people" },
-  { label: "Contacto", href: "/melbourne" },
+  { label: "Productos", href: "/productos" },
+  { label: "Visión", href: "/vision" },
+  { label: "Misión", href: "/mision" },
+  { label: "Sucursales", href: "/sucursales" },
+  { label: "Contacto", href: "/contacto" },
 ];
 
 const quickLinksRight = [
-  { label: "Alumnio", href: "/about" },
-  { label: "Acero", href: "/resources" },
-  { label: "Herrajes", href: "/contact" },
-  { label: "Construccion", href: "/sustainability" },
-  { label: "Tablaroca", href: "/sydney" },
-  { label: "Policarbonato", href: "/sydney" },
+  { label: "Aluminio", href: "/productos/aluminio" },
+  { label: "Acero", href: "/productos/acero" },
+  { label: "Herrajes", href: "/productos/herrajes" },
+  { label: "Construcción", href: "/productos/construccion" },
+  { label: "Tablaroca", href: "/productos/tablaroca" },
+  { label: "Policarbonato", href: "/productos/policarbonato" },
 ];
 
 const conditions = [
-  { label: "Politicas De Privacidad", href: "/privacy-policy" },
-  { label: "Terminos y Condiciones", href: "/legal" },
-  { label: "Terminos De Uso", href: "/legal" },
+  { label: "Políticas de privacidad", href: "/politicas-de-privacidad" },
+  { label: "Términos y condiciones", href: "/terminos-y-condiciones" },
+  { label: "Términos de uso", href: "/terminos-de-uso" },
 ];
 
 const socials = [
-  { label: "Facebook", href: "https://facebook.com", abbr: "f" },
-  { label: "X", href: "https://x.com", abbr: "x" },
-  { label: "Instagram", href: "https://instagram.com", abbr: "ig" },
-  { label: "LinkedIn", href: "https://linkedin.com", abbr: "in" },
-  { label: "Pinterest", href: "https://pinterest.com", abbr: "p" },
-  { label: "YouTube", href: "https://youtube.com", abbr: "yt" },
+  {
+    label: "Facebook",
+    href: "https://www.facebook.com/materialesconstrualamo",
+    abbr: "f",
+  },
+  { label: "Instagram", href: "#", abbr: "ig" },
+  { label: "LinkedIn", href: "#", abbr: "in" },
+  { label: "YouTube", href: "#", abbr: "yt" },
 ];
 
 export default function Footer({
   brandHref = "/",
   brandImg = "/images/logo2.png",
-  brandAlt = "Infinity",
-  employeePortalHref = "/employee_intranet",
-  copyright = "© 2025 El Alamo",
+  brandAlt = "El Álamo",
+  employeePortalHref = "tel:3336380401",
+  copyright = "© 2025 El Álamo",
   accent = "#00a65a", // rojo para “active” como en la referencia
 }) {
   return (
@@ -51,7 +53,7 @@ export default function Footer({
             href={employeePortalHref}
             className="inline-block border-b border-white/60 pb-1 text-sm tracking-wide hover:text-white/90"
           >
-            Trabaja Con Nosotros
+            Trabaja con nosotros
           </Link>
 
           {/* Logo del footer (más grande y responsivo) */}
@@ -119,7 +121,7 @@ export default function Footer({
             </ul>
           </div>
 
-          {/* Sydney */}
+          {/* Guadalajara */}
           <div>
             <h4 className="text-xl font-semibold">
               Pablo Valdez - Guadalajara
@@ -127,22 +129,22 @@ export default function Footer({
             <address className="mt-4 not-italic text-neutral-300">
               C. Pablo Valdez 1363,
               <br />
-              Mirador,44370
+              Mirador, 44370
               <br />
               Guadalajara, Jal.
               <br />
               <br />
               T:{" "}
-              <a href="tel:0293324722" className="hover:text-white">
+              <a href="tel:3336380401" className="hover:text-white">
                 (33) 3638 0401
               </a>
             </address>
           </div>
 
-          {/* Melbourne */}
-          <div>
-            <h4 className="text-xl font-semibold">Ver mas sucursales →</h4>
-          </div>
+          {/* Más sucursales */}
+          <a href="/sucursales">
+            <h4 className="text-xl font-semibold">Ver más sucursales →</h4>
+          </a>
         </div>
 
         <div className="mt-10 h-px w-full bg-white/30" />
@@ -152,7 +154,7 @@ export default function Footer({
           <p className="text-neutral-300 text-sm">{copyright}</p>
 
           <div className="flex items-center gap-3">
-            <span className="mr-2 text-lg font-semibold">Contectado</span>
+            <span className="mr-2 text-lg font-semibold">Conectado</span>
             {/* Iconos en círculo gris — puedes cambiar por SVGs de marcas si quieres */}
             <ul className="flex items-center gap-3">
               {socials.map((s) => (
@@ -180,7 +182,7 @@ export default function Footer({
           <span className="opacity-80 group-hover:opacity-100">Website by</span>
           <img
             src="/images/valentincodeworkslogo.png"
-            alt="ROUV"
+            alt="Valentín CodeWorks"
             width={90}
             height={20}
             className="opacity-80 group-hover:opacity-100 transition"

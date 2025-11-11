@@ -13,9 +13,9 @@ export default function Page() {
       <MenuNav />
       <section id="hero">
         <ProjectHero
-          title="CONSTRUCCION"
-          location="Grupo El Alamo"
-          subtitle="Cemento Holcim, Panel de malla, Clavos"
+          title="Construcción"
+          location="Grupo El Álamo"
+          subtitle="Cemento Holcim, panel de malla, clavos"
           href="#detalles"
           img="/images/construccion/001.jpg"
         />
@@ -23,30 +23,31 @@ export default function Page() {
 
       <ProjectModuleIntro
         iconSrc="/images/logo3.png"
-        iconAlt="El Alamo"
-        title="Construccion"
+        iconAlt="El Álamo"
+        title="Construcción"
         description="En El Álamo ofrecemos una amplia gama de materiales para construcción que garantizan calidad, durabilidad y desempeño en cada proyecto. Atendemos las necesidades de obras residenciales, comerciales e industriales con productos confiables y certificados."
         stats={[
           {
             label: "Marcas:",
             value: "Holcim, Cruz Azul, Fuerte, Maestro, Supremoh",
           },
-          // { label: "AC FOOTAGE", value: "7,909 SQFT" },
         ]}
       />
+
       <section id="detalles">
         <DetailsSection
           img="/images/construccion/02.jpg"
-          imgAlt="Casa Doha exterior"
-          description="Soluciones arquitectónicas de la línea tradicional para diferentes usos, aplicaciones y fachada integral."
+          imgAlt="Materiales de construcción El Álamo"
+          description="Soluciones arquitectónicas de la línea tradicional para diferentes usos, aplicaciones y fachadas integrales."
           items={[
-            "Cemento, Varilla",
+            "Cemento y varilla",
             "Panel 3D",
             "Alambre recocido y clavos",
             "Mortero y adhesivos",
           ]}
         />
       </section>
+
       <FeaturesGrid
         images={[
           {
@@ -66,9 +67,7 @@ export default function Page() {
       />
 
       <VisualizerSection />
-
       <ContactSection />
-
       <Footer />
     </main>
   );

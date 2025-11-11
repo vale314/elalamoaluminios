@@ -52,7 +52,7 @@ export default function Hero({
             EL
           </span>
           <span className="text-[2.25rem] leading-none font-semibold tracking-tight md:text-[3.5rem] lg:text-[5rem] md:text-left">
-            ALAMO
+            ÁLAMO
           </span>
           <span className="text-[2.25rem] leading-none font-semibold tracking-tight md:text-[3.5rem] lg:text-[5rem] md:text-right">
             ALUMINIOS
@@ -68,7 +68,7 @@ export default function Hero({
         <div className="mx-auto max-w-7xl">
           <p className="max-w-xl text-white/90 text-sm md:text-base leading-relaxed">
             Un amplio catálogo de materiales de construcción, con las mejores
-            marcas de aluminio, herrajes, plásticos, acrílicos.
+            marcas de aluminio, herrajes, plásticos y acrílicos.
           </p>
 
           <div className="mt-4">
@@ -76,7 +76,7 @@ export default function Hero({
               onClick={onGetInTouch}
               className="rounded-full bg-white px-6 py-3 text-sm font-semibold text-black transition hover:bg-white/90"
             >
-              Contactanos
+              Contáctanos
             </button>
           </div>
         </div>

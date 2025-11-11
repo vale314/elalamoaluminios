@@ -1,8 +1,7 @@
-import BranchesSection from "@/components/BranchesSection";
 import ContactSection from "@/components/ContactSection";
+import ContactSection2 from "@/components/ContactSection2";
 import Footer from "@/components/Footer";
 import MenuNav from "@/components/MenuNav";
-import MissionSection from "@/components/MissionSection";
 import ProjectHero from "@/components/productos/ProjectHero";
 import VisualizerSection from "@/components/VisualizerSection";
 
@@ -21,6 +20,8 @@ export default function ProductosPage() {
       </section>
 
       <MenuNav />
+
+      <ContactSection2 />
 
       <ContactSection />
 

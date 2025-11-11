@@ -14,8 +14,8 @@ export default function Page() {
       <section id="hero">
         <ProjectHero
           title="Policarbonato"
-          location="Grupo El Alamo"
-          subtitle="Calidad, resistencia, facilidad de acabado"
+          location="Grupo El Álamo"
+          subtitle="Calidad, resistencia y facilidad de acabado"
           href="#detalles"
           img="/images/policarbonato/001.jpg"
         />
@@ -23,22 +23,22 @@ export default function Page() {
 
       <ProjectModuleIntro
         iconSrc="/images/logo3.png"
-        iconAlt="El Alamo"
+        iconAlt="El Álamo"
         title="Policarbonato"
-        description="Láminas fabricadas con resina de la más alta calidad y tecnología. Disponibles en gran variedad de estructuras, espesores, colores."
+        description="Láminas fabricadas con resina de la más alta calidad y tecnología. Disponibles en gran variedad de estructuras, espesores y colores."
         stats={[
           {
             label: "Marcas:",
             value: "",
           },
-          // { label: "AC FOOTAGE", value: "7,909 SQFT" },
         ]}
       />
+
       <section id="detalles">
         <DetailsSection
           img="/images/policarbonato/02.jpg"
           imgAlt=""
-          description=" Material ligero, resistente y versátil, ideal para cubiertas, techos y fachadas. Ofrece alta transmisión de luz natural, gran durabilidad ante impactos y protección UV, lo que lo convierte en una excelente opción para espacios industriales, comerciales y residenciales."
+          description="Material ligero, resistente y versátil, ideal para cubiertas, techos y fachadas. Ofrece alta transmisión de luz natural, gran durabilidad ante impactos y protección UV, lo que lo convierte en una excelente opción para espacios industriales, comerciales y residenciales."
           items={[
             "Transmisión de luz natural",
             "Ideal para espacios con luz difusa",
@@ -49,6 +49,7 @@ export default function Page() {
           ]}
         />
       </section>
+
       <FeaturesGrid
         images={[
           {
@@ -67,16 +68,14 @@ export default function Page() {
         heading="Descargas"
         actions={[
           {
-            label: "Catalogo",
+            label: "Catálogo",
             href: "/docs/ALAMO-Policarbonato-macrolux.pdf",
           },
         ]}
       />
 
       <VisualizerSection />
-
       <ContactSection />
-
       <Footer />
     </main>
   );

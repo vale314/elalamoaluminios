@@ -23,7 +23,7 @@ const ITEMS = [
   {
     href: "/productos/construccion/",
     src: "/images/materialconstruccion-materiales-1-cemento-distribuidora-de-materiales.jpg",
-    title: "Materiales Para Construccion",
+    title: "Materiales para construcción",
     subtitle:
       "Todo lo que necesitas para tu proyecto de construcción, decoración o remodelación",
   },
@@ -44,14 +44,14 @@ const ITEMS = [
   {
     href: "/productos/tinacos-y-cisternas/",
     src: "/images/tinacos-1-tinacos-cisternas-para-casa.jpg",
-    title: "Tinacos y Cisternas",
+    title: "Tinacos y cisternas",
     subtitle:
       "Con doble capa de protección gracias a sus resinas de polietileno de alta calidad",
   },
   {
     href: "/productos/laminas/",
     src: "/images/lamina-8-tejas-para-techos-precios.jpg",
-    title: "Laminas",
+    title: "Láminas",
     subtitle:
       "Las mejores marcas en láminas de todo tipo: tradicionales y modernas",
   },
@@ -59,13 +59,14 @@ const ITEMS = [
     href: "/productos/vitrales/",
     src: "/images/vitrales.jpg",
     title: "Vitrales",
-    subtitle: "Disponibles en gran variedad de estructuras, espesores, colores",
+    subtitle:
+      "Disponibles en gran variedad de estructuras, espesores y colores",
   },
   {
     href: "/productos/laminas-de-poliestireno",
     src: "/images/Acrílico-sólido-verde.jpg",
     title: "Láminas de poliestireno",
-    subtitle: "Son ideales para espacios como canceles de baño y lamparas",
+    subtitle: "Son ideales para espacios como canceles de baño y lámparas",
   },
 ];
 
@@ -130,7 +131,7 @@ function Card({ href, src, title, subtitle }) {
         </a>
         <br />
         <a href={href} className="mt-0 text-[70%] font-medium leading-tight">
-          ver mas →
+          Ver más →
         </a>
       </h3>
 

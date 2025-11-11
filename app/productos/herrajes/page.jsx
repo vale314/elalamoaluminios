@@ -14,7 +14,7 @@ export default function Page() {
       <section id="hero">
         <ProjectHero
           title="Herrajes"
-          location="Grupo El Alamo"
+          location="Grupo El Álamo"
           subtitle="Avellanadoras, barras, bisagras, escuadras..."
           href="#detalles"
           img="/images/herrajes/01.jpg"
@@ -23,7 +23,7 @@ export default function Page() {
 
       <ProjectModuleIntro
         iconSrc="/images/logo3.png"
-        iconAlt="El alamo"
+        iconAlt="El Álamo"
         title="Herrajes"
         description="Encuentra cualquier tipo de herraje: avellanadoras, barras, bisagras, escuadras y más."
         stats={[
@@ -32,17 +32,18 @@ export default function Page() {
             value:
               "Burken, Galier, Herrajes Europeos, Herralum, Jackson, Pennsylvania.",
           },
-          // { label: "AC FOOTAGE", value: "7,909 SQFT" },
         ]}
       />
+
       <section id="detalles">
         <DetailsSection
           img="/images/herrajes/03.jpg"
-          imgAlt="Casa Doha exterior"
-          description="Todo con el estándar de calidad que caracteriza a El Álamo. Marcas como: Burken, Galier, Herrajes Europeos, Herralum, Jackson, Pennsylvania."
-          items={["avellanadoras", "barras", "bisagras", "escuadras"]}
+          imgAlt="Herrajes El Álamo"
+          description="Todo con el estándar de calidad que caracteriza a El Álamo. Marcas como: Burken, Galier, Herrajes Europeos, Herralum, Jackson y Pennsylvania."
+          items={["Avellanadoras", "Barras", "Bisagras", "Escuadras"]}
         />
       </section>
+
       <FeaturesGrid
         images={[
           {
@@ -58,7 +59,7 @@ export default function Page() {
             alt: "Foto C",
           },
         ]}
-        heading="DESCARGAS"
+        heading="Descargas"
         actions={[
           {
             label: "AGM",
@@ -93,9 +94,7 @@ export default function Page() {
       />
 
       <VisualizerSection />
-
       <ContactSection />
-
       <Footer />
     </main>
   );

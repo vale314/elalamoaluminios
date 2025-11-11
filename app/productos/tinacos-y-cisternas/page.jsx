@@ -14,8 +14,8 @@ export default function Page() {
       <section id="hero">
         <ProjectHero
           title="Tinacos y Cisternas"
-          location="Grupo El Alamo"
-          subtitle="Fabricados con l atecnología más avanzada"
+          location="Grupo El Álamo"
+          subtitle="Fabricados con la tecnología más avanzada"
           href="#detalles"
           img="/images/tinacos-y-cisternas/001.jpg"
         />
@@ -23,22 +23,22 @@ export default function Page() {
 
       <ProjectModuleIntro
         iconSrc="/images/logo3.png"
-        iconAlt="El Alamo"
-        title="Tablaroca"
-        description="con doble capa de protección gracias a sus resinas de polietileno de la más alta calidad. Proporciona gran resistencia y ligereza, son fáciles de instalar."
+        iconAlt="El Álamo"
+        title="Tinacos y Cisternas"
+        description="Con doble capa de protección gracias a sus resinas de polietileno de la más alta calidad. Proporcionan gran resistencia y ligereza, y son fáciles de instalar."
         stats={[
           {
             label: "Marcas:",
             value: "Eureka",
           },
-          // { label: "AC FOOTAGE", value: "7,909 SQFT" },
         ]}
       />
+
       <section id="detalles">
         <DetailsSection
           img="/images/tinacos-y-cisternas/02.jpg"
           imgAlt=""
-          description=" Diseñados para el almacenamiento seguro y duradero de agua, los tinacos ofrecen gran resistencia a impactos, rayos UV y cambios de temperatura."
+          description="Diseñados para el almacenamiento seguro y duradero de agua, los tinacos ofrecen gran resistencia a impactos, rayos UV y cambios de temperatura."
           items={[
             "Alta resistencia a impactos",
             "Protección antibacterial",
@@ -48,6 +48,7 @@ export default function Page() {
           ]}
         />
       </section>
+
       <FeaturesGrid
         images={[
           {
@@ -67,9 +68,7 @@ export default function Page() {
       />
 
       <VisualizerSection />
-
       <ContactSection />
-
       <Footer />
     </main>
   );

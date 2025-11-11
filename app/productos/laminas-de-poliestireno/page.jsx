@@ -13,8 +13,8 @@ export default function Page() {
       <MenuNav />
       <section id="hero">
         <ProjectHero
-          title="Laminas de Poliestireno"
-          location="Grupo El Alamo"
+          title="Láminas de Poliestireno"
+          location="Grupo El Álamo"
           subtitle="Para interior, construcción y arquitectura..."
           href="#detalles"
           img="/images/poliestireno/01.jpg"
@@ -23,26 +23,26 @@ export default function Page() {
 
       <ProjectModuleIntro
         iconSrc="/images/logo3.png"
-        iconAlt="El alamo"
-        title="Laminas de Poliestireno"
-        description="Su uso es variado en la decoración interior, construcción y arquitectura y son ideales para decorar espacios como canceles de baño y lamparas."
+        iconAlt="El Álamo"
+        title="Láminas de Poliestireno"
+        description="Su uso es variado en la decoración interior, construcción y arquitectura, y son ideales para decorar espacios como canceles de baño y lámparas."
         stats={[
           {
             label: "Marcas:",
             value: "Newton",
           },
-          // { label: "AC FOOTAGE", value: "7,909 SQFT" },
         ]}
       />
+
       <section id="detalles">
         <DetailsSection
           img="/images/poliestireno/02.jpg"
-          imgAlt="Casa Doha exterior"
+          imgAlt="Láminas de poliestireno"
           description="Ideales para techos y paredes interiores, las láminas de poliestireno ofrecen una solución ligera, económica y estética."
           items={[
             "Ajedrez",
-            "Cordoba",
-            "Delfin",
+            "Córdoba",
+            "Delfín",
             "Gaviota",
             "Hojas Laurel",
             "Lisos",
@@ -50,6 +50,7 @@ export default function Page() {
           ]}
         />
       </section>
+
       <FeaturesGrid
         images={[
           {
@@ -65,40 +66,20 @@ export default function Page() {
             alt: "Foto C",
           },
         ]}
-        heading="DESCARGAS"
+        heading="Descargas"
         actions={[
-          {
-            label: "Ajedrez",
-            href: "/docs/poliestireno01.pdf",
-          },
+          { label: "Ajedrez", href: "/docs/poliestireno01.pdf" },
           { label: "Córdoba", href: "/docs/poliestireno02.pdf" },
-          {
-            label: "Delfín",
-            href: "/docs/poliestireno03.pdf",
-          },
-          {
-            label: "Gaviota",
-            href: "/docs/poliestireno04.pdf",
-          },
-          {
-            label: "Hojas Laurel",
-            href: "/docs/poliestireno05.pdf",
-          },
-          {
-            label: "Lisos",
-            href: "/docs/poliestireno06.pdf",
-          },
-          {
-            label: "Otoño",
-            href: "/docs/poliestireno07.pdf",
-          },
+          { label: "Delfín", href: "/docs/poliestireno03.pdf" },
+          { label: "Gaviota", href: "/docs/poliestireno04.pdf" },
+          { label: "Hojas Laurel", href: "/docs/poliestireno05.pdf" },
+          { label: "Lisos", href: "/docs/poliestireno06.pdf" },
+          { label: "Otoño", href: "/docs/poliestireno07.pdf" },
         ]}
       />
 
       <VisualizerSection />
-
       <ContactSection />
-
       <Footer />
     </main>
   );

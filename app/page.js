@@ -23,10 +23,10 @@ export default function Home() {
       <MenuNav />
 
       <PeoplePowered
-        titleLeft="EL ALAMO"
+        titleLeft="EL ÁLAMO"
         titleRight="ONLINE"
         brandHex="#00A65A" // pon aquí el verde de tu logo
-        ctaLabel="Conoce nuestro catalogo online"
+        ctaLabel="Conoce nuestro catálogo online"
         ctaHref="/brand"
       />
 

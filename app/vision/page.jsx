@@ -12,7 +12,7 @@ export default function ProductosPage() {
       <section id="hero">
         <ProjectHero
           title="Visíon"
-          location="Grupo El Alamo"
+          location="Grupo El Álamo"
           subtitle=""
           href="#detalles"
           img="/images/vitrales/001.jpg"

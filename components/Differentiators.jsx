@@ -9,13 +9,13 @@ const ITEMS = [
   },
   {
     title: "Innovación",
-    icon: "/images/icons/inovacion.png",
-    text: "Queremos generar confianza y bienestar en tus espacios, por lo que siempre estamos en la búsqueda de las últimas tendencias en diseño, tecnología y fabricación de los materiales.",
+    icon: "/images/icons/innovacion.png",
+    text: "Queremos generar confianza y bienestar en tus espacios, por lo que siempre estamos en la búsqueda de las últimas tendencias en diseño, tecnología y fabricación de materiales.",
   },
   {
     title: "Servicio",
     icon: "/images/icons/servicio.png",
-    text: "Inspiramos los mejores espacios y damos las herramientas para volverlos realidad a través de nuestras tiendas a nivel nacional para materializar tus ideas y hacer realidad tus sueños.",
+    text: "Inspiramos los mejores espacios y damos las herramientas para volverlos realidad a través de nuestras tiendas a nivel nacional, para materializar tus ideas y hacer realidad tus sueños.",
   },
 ];
 
