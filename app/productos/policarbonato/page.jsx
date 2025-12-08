@@ -15,7 +15,7 @@ export default function Page() {
         <ProjectHero
           title="Policarbonato"
           location="Grupo El Álamo"
-          subtitle="Calidad, resistencia y facilidad de acabado"
+          subtitle="10 Años de garantía"
           href="#detalles"
           img="/images/policarbonato/001.jpg"
         />
@@ -29,7 +29,7 @@ export default function Page() {
         stats={[
           {
             label: "Marcas:",
-            value: "",
+            value: "MACROCUX.",
           },
         ]}
       />
@@ -40,6 +40,7 @@ export default function Page() {
           imgAlt=""
           description="Material ligero, resistente y versátil, ideal para cubiertas, techos y fachadas. Ofrece alta transmisión de luz natural, gran durabilidad ante impactos y protección UV, lo que lo convierte en una excelente opción para espacios industriales, comerciales y residenciales."
           items={[
+            "Servicio y venta al corte",
             "Transmisión de luz natural",
             "Ideal para espacios con luz difusa",
             "Resistencia al impacto",

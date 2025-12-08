@@ -39,9 +39,9 @@ const socials = [
 export default function Footer({
   brandHref = "/",
   brandImg = "/images/logo2.png",
-  brandAlt = "El Álamo",
+  brandAlt = "Constru Alamo",
   employeePortalHref = "tel:3336380401",
-  copyright = "© 2025 El Álamo",
+  copyright = "© 2025 Constru Alamo",
   accent = "#00a65a", // rojo para “active” como en la referencia
 }) {
   return (

@@ -24,7 +24,7 @@ const ITEMS = [
     img: "/images/productos/4.jpg",
   },
   {
-    title: "Láminas de Poliestireno",
+    title: "Lámina plástica para cancel de baño",
     location: "Decoración interior, construcción y arquitectura...",
     status: "VER MÁS",
     href: "/productos/laminas-de-poliestireno",
@@ -65,13 +65,13 @@ const ITEMS = [
     href: "/productos/laminas",
     img: "/images/productos/9.jpg",
   },
-  {
-    title: "Vitrales",
-    location: "Variedad de estructuras, espesores y colores...",
-    status: "VER MÁS",
-    href: "/productos/vitrales",
-    img: "/images/productos/10.jpg",
-  },
+  // {
+  //   title: "Vitrales",
+  //   location: "Variedad de estructuras, espesores y colores...",
+  //   status: "VER MÁS",
+  //   href: "/productos/vitrales",
+  //   img: "/images/productos/10.jpg",
+  // },
 ];
 
 export default function ProjectsGrid({ items = ITEMS }) {

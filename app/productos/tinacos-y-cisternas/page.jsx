@@ -29,7 +29,7 @@ export default function Page() {
         stats={[
           {
             label: "Marcas:",
-            value: "Eureka",
+            value: "",
           },
         ]}
       />
@@ -49,7 +49,7 @@ export default function Page() {
         />
       </section>
 
-      <FeaturesGrid
+      {/* <FeaturesGrid
         images={[
           {
             src: "/images/tinacos-y-cisternas/03.jpg",
@@ -65,7 +65,7 @@ export default function Page() {
           },
         ]}
         heading=""
-      />
+      /> */}
 
       <VisualizerSection />
       <ContactSection />

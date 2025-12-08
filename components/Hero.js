@@ -48,15 +48,15 @@ export default function Hero({
       {/* HEADLINE centrado exacto */}
       <div className="absolute left-4 right-4 md:left-8 md:right-8 top-1/2 -translate-y-1/2 mx-auto max-w-7xl">
         <h1 className="grid grid-cols-1 text-white md:grid-cols-3 md:gap-4">
-          <span className="text-[2.25rem] leading-none font-semibold tracking-tight md:text-[3.5rem] lg:text-[5rem] md:text-left">
-            EL
+          <span className="text-[2.5rem] leading-none font-semibold tracking-tight md:text-[3.9rem] lg:text-[5rem] md:text-left">
+            CONSTRU
           </span>
-          <span className="text-[2.25rem] leading-none font-semibold tracking-tight md:text-[3.5rem] lg:text-[5rem] md:text-left">
+          <span className="text-[2.5rem] leading-none font-semibold tracking-tight md:text-[3.5rem] lg:text-[5rem] md:text-left">
             ÁLAMO
           </span>
-          <span className="text-[2.25rem] leading-none font-semibold tracking-tight md:text-[3.5rem] lg:text-[5rem] md:text-right">
+          {/* <span className="text-[2.25rem] leading-none font-semibold tracking-tight md:text-[3.5rem] lg:text-[5rem] md:text-right">
             ALUMINIOS
-          </span>
+          </span> */}
         </h1>
       </div>
 

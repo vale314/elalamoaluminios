@@ -13,7 +13,7 @@ export default function Page() {
       <MenuNav />
       <section id="hero">
         <ProjectHero
-          title="Láminas de Poliestireno"
+          title="Lámina plástica para cancel de baño"
           location="Grupo El Álamo"
           subtitle="Para interior, construcción y arquitectura..."
           href="#detalles"
@@ -24,7 +24,7 @@ export default function Page() {
       <ProjectModuleIntro
         iconSrc="/images/logo3.png"
         iconAlt="El Álamo"
-        title="Láminas de Poliestireno"
+        title="Lámina plástica para cancel de baño"
         description="Su uso es variado en la decoración interior, construcción y arquitectura, y son ideales para decorar espacios como canceles de baño y lámparas."
         stats={[
           {
@@ -37,7 +37,7 @@ export default function Page() {
       <section id="detalles">
         <DetailsSection
           img="/images/poliestireno/02.jpg"
-          imgAlt="Láminas de poliestireno"
+          imgAlt="Lámina plástica para cancel de baño"
           description="Ideales para techos y paredes interiores, las láminas de poliestireno ofrecen una solución ligera, económica y estética."
           items={[
             "Ajedrez",

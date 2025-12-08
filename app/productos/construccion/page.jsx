@@ -29,7 +29,8 @@ export default function Page() {
         stats={[
           {
             label: "Marcas:",
-            value: "Holcim, Cruz Azul, Fuerte, Maestro, Supremoh",
+            value:
+              "Cemex, Pegadomo, Holcim, Cruz Azul, Fuerte, Maestro, Supremoh",
           },
         ]}
       />
@@ -44,25 +45,31 @@ export default function Page() {
             "Panel 3D",
             "Alambre recocido y clavos",
             "Mortero y adhesivos",
+            "Arena",
+            "Pega Piso",
+            "Pega Azulejo",
+            "Mortero",
           ]}
         />
       </section>
 
       <FeaturesGrid
-        images={[
-          {
-            src: "/images/construccion/05.jpg",
-            alt: "Foto C",
-          },
-          {
-            src: "/images/construccion/04.jpg",
-            alt: "Foto B",
-          },
-          {
-            src: "/images/construccion/03.jpg",
-            alt: "Foto A",
-          },
-        ]}
+        images={
+          [
+            // {
+            //   src: "/images/construccion/05.jpg",
+            //   alt: "Foto C",
+            // },
+            // {
+            //   src: "/images/construccion/04.jpg",
+            //   alt: "Foto B",
+            // },
+            // {
+            //   src: "/images/construccion/03.jpg",
+            //   alt: "Foto A",
+            // },
+          ]
+        }
         heading=""
       />
 

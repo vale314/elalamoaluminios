@@ -22,7 +22,7 @@ const ITEMS = [
   },
   {
     href: "/productos/construccion/",
-    src: "/images/materialconstruccion-materiales-1-cemento-distribuidora-de-materiales.jpg",
+    src: "/images/construccion/02.jpg",
     title: "Materiales para construcción",
     subtitle:
       "Todo lo que necesitas para tu proyecto de construcción, decoración o remodelación",
@@ -43,7 +43,7 @@ const ITEMS = [
   },
   {
     href: "/productos/tinacos-y-cisternas/",
-    src: "/images/tinacos-1-tinacos-cisternas-para-casa.jpg",
+    src: "/images/tinacos-1-tinacos-cisternas-para-casa1.jpg",
     title: "Tinacos y cisternas",
     subtitle:
       "Con doble capa de protección gracias a sus resinas de polietileno de alta calidad",
@@ -55,17 +55,17 @@ const ITEMS = [
     subtitle:
       "Las mejores marcas en láminas de todo tipo: tradicionales y modernas",
   },
-  {
-    href: "/productos/vitrales/",
-    src: "/images/vitrales.jpg",
-    title: "Vitrales",
-    subtitle:
-      "Disponibles en gran variedad de estructuras, espesores y colores",
-  },
+  // {
+  //   href: "/productos/vitrales/",
+  //   src: "/images/vitrales.jpg",
+  //   title: "Vitrales",
+  //   subtitle:
+  //     "Disponibles en gran variedad de estructuras, espesores y colores",
+  // },
   {
     href: "/productos/laminas-de-poliestireno",
     src: "/images/Acrilico-solido-verde.jpg",
-    title: "Láminas de poliestireno",
+    title: "Lámina plástica para cancel de baño",
     subtitle: "Son ideales para espacios como canceles de baño y lámparas",
   },
 ];
