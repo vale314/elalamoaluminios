@@ -22,7 +22,7 @@ const ITEMS = [
   },
   {
     href: "/productos/construccion/",
-    src: "/images/construccion/02.jpg",
+    src: "/images/construccion/06.jpg",
     title: "Materiales para construcción",
     subtitle:
       "Todo lo que necesitas para tu proyecto de construcción, decoración o remodelación",

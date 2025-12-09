@@ -54,22 +54,20 @@ export default function Page() {
       </section>
 
       <FeaturesGrid
-        images={
-          [
-            // {
-            //   src: "/images/construccion/05.jpg",
-            //   alt: "Foto C",
-            // },
-            // {
-            //   src: "/images/construccion/04.jpg",
-            //   alt: "Foto B",
-            // },
-            // {
-            //   src: "/images/construccion/03.jpg",
-            //   alt: "Foto A",
-            // },
-          ]
-        }
+        images={[
+          {
+            src: "/images/construccion/06.jpg",
+            alt: "CEMEX",
+          },
+          // {
+          //   src: "/images/construccion/04.jpg",
+          //   alt: "Foto B",
+          // },
+          // {
+          //   src: "/images/construccion/03.jpg",
+          //   alt: "Foto A",
+          // },
+        ]}
         heading=""
       />
 
