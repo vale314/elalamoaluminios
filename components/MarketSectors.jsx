@@ -43,7 +43,7 @@ const ITEMS = [
   },
   {
     href: "/productos/tinacos-y-cisternas/",
-    src: "/images/tinacos-1-tinacos-cisternas-para-casa1.jpg",
+    src: "/images/productos/11.jpg",
     title: "Tinacos y cisternas",
     subtitle:
       "Con doble capa de protección gracias a sus resinas de polietileno de alta calidad",

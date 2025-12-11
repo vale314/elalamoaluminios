@@ -56,7 +56,7 @@ const ITEMS = [
     location: "Tecnología de rotomoldeo, doble capa de protección...",
     status: "VER MÁS",
     href: "/productos/tinacos-y-cisternas",
-    img: "/images/productos/8.jpg",
+    img: "/images/productos/11.jpg",
   },
   {
     title: "Láminas",

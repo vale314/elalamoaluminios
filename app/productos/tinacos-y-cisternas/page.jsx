@@ -29,7 +29,11 @@ export default function Page() {
         stats={[
           {
             label: "Marcas:",
-            value: "",
+            value: "Suplast",
+          },
+          {
+            label: "Medidas:",
+            value: "450 lts, 600 lts, 750 lts, 1100 lts, 5000 lts, 10000 lts",
           },
         ]}
       />

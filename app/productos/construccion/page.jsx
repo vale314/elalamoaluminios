@@ -59,14 +59,14 @@ export default function Page() {
             src: "/images/construccion/06.jpg",
             alt: "CEMEX",
           },
-          // {
-          //   src: "/images/construccion/04.jpg",
-          //   alt: "Foto B",
-          // },
-          // {
-          //   src: "/images/construccion/03.jpg",
-          //   alt: "Foto A",
-          // },
+          {
+            src: "/images/construccion/07.jpeg",
+            alt: "Foto B",
+          },
+          {
+            src: "/images/construccion/04.jpg",
+            alt: "Foto A",
+          },
         ]}
         heading=""
       />
