@@ -36,7 +36,7 @@ export default function Page() {
 
       <section id="detalles">
         <DetailsSection
-          img="/images/poliestireno/02.jpg"
+          img="/images/poliestireno/06.jpg"
           imgAlt="Lámina plástica para cancel de baño"
           description="Ideales para techos y paredes interiores, las láminas de poliestireno ofrecen una solución ligera, económica y estética."
           items={[

@@ -65,6 +65,20 @@ const ITEMS = [
     href: "/productos/laminas",
     img: "/images/productos/9.jpg",
   },
+  {
+    title: "Ferretería y Herramientas",
+    location: "Con todo tipo de herramientas y productos...",
+    status: "VER MÁS",
+    href: "/productos/ferreteria-y-herramientas",
+    img: "/images/productos/12.jpg",
+  },
+  {
+    title: "Lámina desplegada y mosquiteros",
+    location: "Ve y siente la calidad en nuestros productos...",
+    status: "VER MÁS",
+    href: "/productos/lamina-desplegada-y-mosquitero",
+    img: "/images/productos/13.jpg",
+  },
   // {
   //   title: "Vitrales",
   //   location: "Variedad de estructuras, espesores y colores...",

@@ -26,13 +26,14 @@ export default function Page() {
         iconAlt="El Álamo"
         title="Construcción"
         description="En El Álamo ofrecemos una amplia gama de materiales para construcción que garantizan calidad, durabilidad y desempeño en cada proyecto. Atendemos las necesidades de obras residenciales, comerciales e industriales con productos confiables y certificados."
-        stats={[
-          {
-            label: "Marcas:",
-            value:
-              "Cemex, Pegadomo, Holcim, Cruz Azul, Fuerte, Maestro, Supremoh",
-          },
-        ]}
+        stats={[]}
+        // stats={[
+        //   {
+        //     label: "Marcas:",
+        //     value:
+        //       "Cemex, Pegadomo, Holcim, Cruz Azul, Fuerte, Maestro, Supremoh",
+        //   },
+        // ]}
       />
 
       <section id="detalles">

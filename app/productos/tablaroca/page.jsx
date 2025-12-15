@@ -52,6 +52,16 @@ export default function Page() {
       <FeaturesGrid
         images={[
           {
+            src: "/images/tablaroca/005.jpg",
+            alt: "Foto C",
+          },
+        ]}
+        heading=""
+      />
+
+      <FeaturesGrid
+        images={[
+          {
             src: "/images/tablaroca/03.jpg",
             alt: "Foto C",
           },
